@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Dice al browser che questo file è una pagina HTML -->
+
+<html lang="it">
+<!-- lang="it" significa che la lingua è l’italiano -->
+
+<head>
+    <!-- La parte "head" contiene informazioni non visibili nella pagina -->
+
+    <meta charset="UTF-8">
+
+    <title>Calcolo Codice Fiscale</title>
+    <!-- Titolo che appare nella scheda del browser -->
+</head>
+
+<body>
+    <!-- Qui va tutto quello che si vede nella pagina -->
+
+    <h2>Calcolo Codice Fiscale</h2>
+    <!-- Titolo  -->
+
+    <label>Cognome: </label>
+    <!-- Testo che spiega cosa scrivere -->
+    <input id="cognome">
+    <!-- Casella di testo dove l’utente scrive il cognome -->
+    <br><br>
+
+    <label>Nome: </label>
+    <input id="nome">
+    <br><br>
+
+    <label>Sesso (M/F): </label>
+    <input id="sesso" maxlength="1">
+    <!-- maxlength="1" permette di scrivere solo 1 carattere -->
+    <br><br>
+
+    <label>Data di nascita: </label>
+    <input type="date" id="data">
+    <!-- type="date" mostra un calendario -->
+    <br><br>
+
+    <label>Comune di nascita (codice catastale, es. F205 Milano): </label>
+    <input id="comune">
+    <br><br>
+
+    <button id="calcola">Calcola Codice Fiscale</button>
+    <!-- Pulsante che servirà per avviare il calcolo -->
+
+    <h3>Risultato:</h3>
+    <!-- Titolo -->
+
+    <p id="risultato"></p>
+    <!-- Qui verrà scritto il codice fiscale calcolato -->
+
+    <script src="script.js"></script>
+    <!-- Collega il file JavaScript che contiene il codice
+         per fare i calcoli -->
+
+</body>
+</html>
